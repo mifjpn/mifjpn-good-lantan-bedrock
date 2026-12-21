@@ -1,0 +1,105 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.mifjpn.lantern.first_person": {
+      "loop": true,
+      "bones": {
+        "root_item": {
+          "position": [
+            1.9,
+            -3.2,
+            -1.6
+          ],
+          "rotation": [
+            8.0,
+            -24.0,
+            -4.0
+          ],
+          "scale": 0.72
+        },
+        "lantern_pendulum": {
+          "rotation": [
+            "math.sin(q.life_time * 135.0) * 2.8",
+            "0.0",
+            "math.cos(q.life_time * 115.0) * 2.4"
+          ]
+        },
+        "flame_core": {
+          "scale": [
+            "1.0 + math.sin(q.life_time * 520.0) * 0.07",
+            "1.0 + math.cos(q.life_time * 640.0) * 0.11",
+            "1.0 + math.sin(q.life_time * 520.0) * 0.07"
+          ]
+        }
+      }
+    },
+    "animation.mifjpn.lantern.third_person": {
+      "loop": true,
+      "bones": {
+        "root_item": {
+          "position": [
+            0.0,
+            -1.2,
+            -1.8
+          ],
+          "rotation": [
+            66.0,
+            4.0,
+            0.0
+          ],
+          "scale": 0.65
+        },
+        "lantern_pendulum": {
+          "rotation": [
+            "math.sin(q.life_time * 135.0) * 3.5",
+            "0.0",
+            "0.0"
+          ]
+        }
+      }
+    },
+    "animation.mifjpn.chain.first_person": {
+      "loop": true,
+      "bones": {
+        "root_item": {
+          "position": [
+            1.8,
+            -2.8,
+            -1.6
+          ],
+          "rotation": [
+            12.0,
+            -22.0,
+            -5.0
+          ],
+          "scale": 0.72
+        },
+        "chain_links": {
+          "rotation": [
+            "math.sin(q.life_time * 140.0) * 2.2",
+            "0.0",
+            "math.cos(q.life_time * 120.0) * 1.8"
+          ]
+        }
+      }
+    },
+    "animation.mifjpn.chain.third_person": {
+      "loop": true,
+      "bones": {
+        "root_item": {
+          "position": [
+            0.0,
+            0.8,
+            -1.4
+          ],
+          "rotation": [
+            72.0,
+            4.0,
+            0.0
+          ],
+          "scale": 0.64
+        }
+      }
+    }
+  }
+}

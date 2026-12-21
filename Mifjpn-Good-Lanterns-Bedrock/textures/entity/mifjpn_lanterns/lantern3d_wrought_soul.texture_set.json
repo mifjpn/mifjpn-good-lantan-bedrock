@@ -1,0 +1,8 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:texture_set": {
+    "color": "lantern3d_wrought_soul",
+    "metalness_emissive_roughness": "lantern3d_wrought_soul_mer",
+    "normal": "lantern3d_wrought_soul_normal"
+  }
+}

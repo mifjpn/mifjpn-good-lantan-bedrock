@@ -1,0 +1,32 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Mifjpn 3D Lanterns & Chains PBR (Bedrock)",
+    "description": "Swinging 3D Handheld Lanterns & Interlocking Chains (Iron, Soul & Copper Oxidation Stages) + 128x Emissive PBR for Bedrock 26.0+",
+    "uuid": "ed533e01-a1f5-5a30-b6dc-fccc3935788f",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "068145e1-15e9-51d9-88cd-e8d350ce251a",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "capabilities": [
+    "pbr"
+  ]
+}
