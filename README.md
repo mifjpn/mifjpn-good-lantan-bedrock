@@ -8,8 +8,6 @@
 
 Procedural **Swinging 3D Handheld Lanterns, Interlocking 3D Chains & 128x128 Emissive Forged/Copper-Patina PBR (`Mifjpn-Good-Lanterns-Bedrock.mcpack`)** engineered from scratch for **Minecraft Bedrock Edition 26.0+** (`min_engine_version: 1.26.0`, RenderDragon / Vibrant Visuals).
 
-外部画像や第三者アセットを使用せず、**通常ランタン・魂のランタン・銅ランタン全酸化段階（錆止め含む10種）と鉄鎖・銅鎖（10種）の統合版ネイティブ 3D Attachable（振り子スイング＆灯火ゆらぎ）**、および設置ブロック・アイテム用の 128x128 鍛鉄／緑青パティナ／発光ガラス立体法線 PBR を `NumPy` + `Pillow` から自動合成するパック（MITライセンス）です。
-
 ---
 
 ## Key Features / 技術仕様
